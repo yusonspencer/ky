@@ -330,3 +330,24 @@ nav a{white-space:nowrap}
   nav a:not(.btn){order:2;flex:1 1 auto;min-height:44px;display:flex;align-items:center;justify-content:center}
   section{scroll-margin-top:140px}
 }
+
+/* Holiday banner (hides itself after its date) */
+.holiday{background:var(--red);color:var(--cream);font-size:15px}
+.holiday .wrap{display:flex;align-items:center;justify-content:center;gap:6px 16px;flex-wrap:wrap;padding-top:9px;padding-bottom:9px;text-align:center}
+.holiday p{margin:0}
+.holiday a{color:var(--cream);font-weight:800;text-underline-offset:3px;white-space:nowrap;min-height:28px;display:inline-flex;align-items:center}
+/* What's inside */
+.card .contains{font-size:14px;color:var(--mute);margin:-4px 0 12px}
+/* Questions and answers */
+.faq{margin-top:26px;background:var(--white);border-radius:28px;padding:32px}
+.faq h3{font-size:26px;margin-bottom:8px}
+.faq details{border-bottom:1px dashed var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{cursor:pointer;font-weight:800;font-size:18px;padding:16px 34px 16px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-family:Fredoka,sans-serif;font-size:26px;color:var(--red)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0 0 18px;color:var(--mute)}
+.faq a{color:var(--red);font-weight:800}
+.center.two{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+@media (max-width:620px){.faq{padding:24px 20px}.holiday{font-size:14px}}

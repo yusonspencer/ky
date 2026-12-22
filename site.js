@@ -128,3 +128,8 @@ if($('.hero'))$$('a[href="index.html"]').forEach(a=>a.addEventListener('click',e
   v.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
   v.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(n+(d<0?1:-1))});
 })();
+
+// Holiday banner: hide it after its last day (Manila time)
+(()=>{const b=document.querySelector('.holiday[data-until]');if(!b)return;
+  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Manila'});
+  if(today>=b.dataset.until)b.remove()})();
