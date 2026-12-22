@@ -19,8 +19,9 @@
 <link rel="icon" type="image/png" sizes="48x48" href="images/icons/favicon-48.png">
 <link rel="icon" type="image/png" sizes="512x512" href="images/icons/icon-512.png">
 <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=9">
+<link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=10">
 </head>
 <body>
 
@@ -58,8 +59,8 @@
           </div>
         </div>
         <ul class="gallery" aria-label="Photos of our pies being made by hand">
-          <li><button type="button"><img src="images/handmade/6-baked.jpg" alt="Golden egg pie cut into slices" width="2000" height="1333" loading="lazy" style="object-position:12% 50%"></button></li>
-          <li><button type="button"><img src="images/handmade/1-rolled.jpg" alt="Two hands rolling out yellow pie dough with a rolling pin" width="1800" height="1200" loading="lazy" style="object-position:50% 45%"></button></li>
+          <li><button type="button"><img src="images/handmade/6-baked.webp" alt="Golden egg pie cut into slices" width="2000" height="1333" loading="lazy" style="object-position:12% 50%"></button></li>
+          <li><button type="button"><img src="images/handmade/1-rolled.webp" alt="Two hands rolling out yellow pie dough with a rolling pin" width="1800" height="1200" loading="lazy" style="object-position:50% 45%"></button></li>
         </ul>
       </div>
     </div>
@@ -119,12 +120,12 @@
     <div class="panel">
       <div>
         <div class="line" data-item="egg" data-name="Egg Pie" data-price="195">
-          <img loading="lazy" src="images/egg-pie-slice-rot-minus90.jpg" alt="" style="object-position:50% 50%">
+          <img loading="lazy" src="images/egg-pie-slice-rot-minus90.webp" alt="" style="object-position:50% 50%">
           <div><h3>Egg Pie</h3><span>₱195 each</span></div>
           <div class="step"><button type="button" class="less" aria-label="One less Egg Pie" disabled>−</button><output aria-label="Egg Pie quantity">0</output><button type="button" class="more" aria-label="One more Egg Pie">+</button></div>
         </div>
         <div class="line" data-item="cassava" data-name="Cassava Cake" data-price="195">
-          <img loading="lazy" src="images/cassava-cake-tray.jpg" alt="" style="object-position:50% 50%">
+          <img loading="lazy" src="images/cassava-cake-tray.webp" alt="" style="object-position:50% 50%">
           <div><h3>Cassava Cake</h3><span>₱195 each</span></div>
           <div class="step"><button type="button" class="less" aria-label="One less Cassava Cake" disabled>−</button><output aria-label="Cassava Cake quantity">0</output><button type="button" class="more" aria-label="One more Cassava Cake">+</button></div>
         </div>
@@ -159,7 +160,7 @@
     </div>
   </form>
 </dialog>
-<script src="site.js?v=9"></script>
+<script src="site.js?v=10"></script>
 
 </body>
 </html>

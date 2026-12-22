@@ -9,8 +9,15 @@ const manila=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Manila'});
   v.addEventListener('play',sync);v.addEventListener('pause',sync);
   b.onclick=()=>v.paused?v.play():v.pause();
   if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.autoplay=false;v.pause()}
+  // Phones set to save data: keep the still picture, don't download the video
+  if(navigator.connection&&navigator.connection.saveData){v.autoplay=false;v.preload='none';v.pause()}
   sync();
 })();
+
+// Where the website lives on GitHub (owner/repository), worked out from its address
+window.kyRepo=()=>{const h=location.hostname.match(/^([\w-]+)\.github\.io$/i);if(!h)return null;const first=location.pathname.split('/')[1];return h[1]+'/'+(first&&!first.includes('.')?first:h[1]+'.github.io')};
+// Reads the numbers out of today.js without running it
+window.kyParseToday=t=>{t=t.replace(/\/\/.*$/gm,'');const n=k=>{const m=t.match(new RegExp('\\b'+k+'\\s*:\\s*(\\d+)'));return m?+m[1]:0};const d=t.match(/date\s*:\s*"([^"]*)"/);if(!d)return null;return{sample:/sample\s*:\s*true/.test(t),date:d[1],left:{egg:n('egg'),cassava:n('cassava'),buko:n('buko')}}};
 
 // Fresh today board: numbers come from today.js, always the newest copy (never an old saved one)
 (()=>{
@@ -23,10 +30,16 @@ const manila=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Manila'});
     if(d.sample){const s=document.createElement('span');s.className='tag';s.textContent='Sample numbers';$('div',box).append(s)}
     $('ul',box).innerHTML=Object.keys(names).map(k=>{const n=Math.max(0,parseInt((d.left||{})[k])||0);return `<li class="${n?'':'out'}"><b>${n||'Sold out'}</b>${names[k]}${n?' left':''}</li>`}).join('');
   };
-  const s=document.createElement('script');
-  s.src='today.js?t='+Date.now();
-  s.onload=show;s.onerror=show;
-  document.head.append(s);
+  // On the live site, read the saved numbers straight from GitHub (shows within seconds of pressing Update);
+  // if GitHub doesn't answer, use the published copy of today.js instead
+  const fallback=()=>{const s=document.createElement('script');s.src='today.js?t='+Date.now();s.onload=s.onerror=show;document.head.append(s)};
+  const repo=window.kyRepo();
+  if(!repo)return fallback();
+  const ctl=new AbortController();setTimeout(()=>ctl.abort(),4000);
+  fetch(`https://api.github.com/repos/${repo}/contents/today.js?ref=main&t=${Date.now()}`,{headers:{Accept:'application/vnd.github.raw'},cache:'no-store',signal:ctl.signal})
+    .then(r=>r.ok?r.text():Promise.reject())
+    .then(t=>{window.KY_TODAY=window.kyParseToday(t);if(!window.KY_TODAY)throw 0;show()})
+    .catch(fallback);
 })();
 
 // KY logos open the home page. Already there? Just go back to the top.
