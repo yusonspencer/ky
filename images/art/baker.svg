@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" role="img" aria-label="Illustration of a baker holding an egg pie"><rect width="480" height="560" fill="#FFE3AE"/><circle cx="240" cy="250" r="210" fill="#F3B75C"/>
+<path d="M70 560 Q74 372 178 350 L302 350 Q406 372 410 560Z" fill="#C8502B"/>
+<path d="M208 300 h64 v56 q-32 28 -64 0Z" fill="#C98A5E"/>
+<path d="M158 214 Q154 324 240 328 Q326 324 322 214 Q318 150 240 150 Q162 150 158 214Z" fill="#DDA176"/>
+<path d="M156 224 Q150 160 188 150 L292 150 Q330 160 324 224 Q306 206 300 178 L180 178 Q174 206 156 224Z" fill="#34190E"/>
+<path d="M172 160 L166 108 Q128 92 148 56 Q170 28 202 42 Q240 12 278 42 Q312 28 332 58 Q350 92 314 108 L308 160Z" fill="#FFFDF8"/><path d="M172 160 L169 134 Q240 148 311 134 L308 160 Q240 174 172 160Z" fill="#F0DFC4"/>
+<circle cx="208" cy="234" r="7" fill="#34190E"/><circle cx="272" cy="234" r="7" fill="#34190E"/><path d="M208 270 Q240 300 272 270" fill="none" stroke="#34190E" stroke-width="7" stroke-linecap="round"/><circle cx="186" cy="262" r="13" fill="#C8502B" opacity=".3"/><circle cx="294" cy="262" r="13" fill="#C8502B" opacity=".3"/>
+<path d="M176 352 L188 418 L292 418 L304 352 L326 358 L344 560 L136 560 L154 358Z" fill="#FFF4E0"/>
+<ellipse cx="240" cy="500" rx="138" ry="32" fill="#D8D2C8"/><path d="M110 480 Q122 526 240 528 Q358 526 370 480Z" fill="#B8702F"/><ellipse cx="240" cy="478" rx="136" ry="32" fill="#C98339"/><ellipse cx="240" cy="476" rx="118" ry="25" fill="#F2B43C"/><path d="M240 476 L132 468 M240 476 L206 500 M240 476 L330 492 M240 476 L270 452" stroke="#C98A22" stroke-width="3"/>
+<path d="M84 470 Q88 520 136 520 Q154 508 138 494 Q116 488 112 466Z" fill="#DDA176"/><path d="M396 470 Q392 520 344 520 Q326 508 342 494 Q364 488 368 466Z" fill="#DDA176"/></svg>
