@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>KY remaining stocks</title>
+<meta name="theme-color" content="#5A3420">
+<link rel="icon" type="image/png" sizes="48x48" href="images/icons/favicon-48.png">
+<link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cocoa:#5A3420;--caramel:#E9A23B;--red:#C8502B;--cream:#FFF4E0;--line:#EBD9BE;--mute:#7A5A44}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--cocoa);font:17px/1.5 Nunito,system-ui,sans-serif}
+header{background:var(--cocoa);color:var(--cream);padding:16px 20px;display:flex;align-items:center;gap:14px;position:relative}
+header::after{content:"";position:absolute;left:0;right:0;top:100%;height:18px;background:repeating-linear-gradient(90deg,#C8502B 0 30px,#E9A23B 30px 60px);-webkit-mask:radial-gradient(circle at 15px 3px,#000 15px,#0000 15.6px) 0 0/30px 18px;mask:radial-gradient(circle at 15px 3px,#000 15px,#0000 15.6px) 0 0/30px 18px}
+header svg{width:52px;height:52px;flex:0 0 52px}
+h1,h2{font-family:Fredoka,sans-serif;margin:0;line-height:1.1}
+header h1{font-size:22px}
+header p{margin:2px 0 0;font-size:14px;opacity:.85}
+main{max-width:520px;margin:0 auto;padding:40px 16px 48px}
+.card{background:#FFFDF8;border:3px solid var(--cocoa);border-radius:22px;box-shadow:6px 6px 0 var(--cocoa);padding:22px}
+.date{font-weight:800;margin:0 0 14px}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:14px 0;border-bottom:1px dashed var(--line)}
+.row:last-of-type{border-bottom:0}
+.row h2{font-size:22px}
+.row small{display:block;font-weight:800;color:var(--red);min-height:20px}
+.step{display:flex;align-items:center;gap:6px}
+.step button{width:48px;height:48px;border-radius:50%;border:0;background:var(--caramel);color:var(--cocoa);font:800 26px/1 Nunito,sans-serif;cursor:pointer}
+.step input{width:64px;height:48px;text-align:center;font:700 24px Fredoka,sans-serif;color:var(--cocoa);border:2px solid var(--line);border-radius:14px;background:#fff}
+.btn{display:block;width:100%;margin-top:18px;min-height:56px;border:0;border-radius:999px;background:var(--red);color:var(--cream);font:800 18px Nunito,sans-serif;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:wait}
+.plain{background:none;border:0;color:var(--cocoa);font:800 15px Nunito,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px;padding:0}
+[role=status]{margin:14px 0 0;font-weight:800;min-height:26px;text-align:center}
+.ok{color:var(--cocoa)}.bad{color:var(--red)}
+.setup{margin-top:26px}
+.setup h2{font-size:22px;margin-bottom:8px}
+.setup p,.setup li{color:var(--mute);font-size:15px}
+.setup ol{padding-left:20px;margin:8px 0 14px}
+.setup label{display:block;font-weight:800;margin-top:12px;font-size:15px}
+.setup input{width:100%;min-height:48px;margin-top:6px;border:2px solid var(--line);border-radius:14px;padding:8px 12px;font:700 16px Nunito,sans-serif;color:var(--cocoa);background:#fff}
+.links{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px}
+.links a{color:var(--red);font-weight:800}
+:is(button,input,a):focus-visible{outline:3px solid var(--caramel);outline-offset:3px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#5A3420" stroke="#FFF4E0" stroke-width="6"/><circle cx="100" cy="100" r="82" fill="none" stroke="#E9A23B" stroke-width="3"/><text x="100" y="122" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="72" fill="#E9A23B">KY</text></svg>
+  <div><h1>Remaining stocks</h1><p>Updates "Fresh today" on the website</p></div>
+</header>
+
+<main>
+  <form class="card" id="stock">
+    <p class="date"></p>
+    <div class="row" data-k="egg"><div><h2>Egg Pie</h2><small></small></div><div class="step"><button type="button" class="less" aria-label="One less Egg Pie">−</button><input type="number" inputmode="numeric" min="0" max="999" aria-label="Egg Pie left"><button type="button" class="more" aria-label="One more Egg Pie">+</button></div></div>
+    <div class="row" data-k="cassava"><div><h2>Cassava Cake</h2><small></small></div><div class="step"><button type="button" class="less" aria-label="One less Cassava Cake">−</button><input type="number" inputmode="numeric" min="0" max="999" aria-label="Cassava Cake left"><button type="button" class="more" aria-label="One more Cassava Cake">+</button></div></div>
+    <div class="row" data-k="buko"><div><h2>Buko Pie</h2><small></small></div><div class="step"><button type="button" class="less" aria-label="One less Buko Pie">−</button><input type="number" inputmode="numeric" min="0" max="999" aria-label="Buko Pie left"><button type="button" class="more" aria-label="One more Buko Pie">+</button></div></div>
+    <button class="btn" type="submit">Update the website</button>
+    <p role="status" aria-live="polite"></p>
+    <div class="links"><a href="index.html" target="_blank" rel="noopener">See the website</a><button type="button" class="plain" id="open-setup">Settings</button></div>
+  </form>
+
+  <section class="card setup" id="setup" hidden>
+    <h2>One-time setup</h2>
+    <p>This page saves your numbers to your website on GitHub. It needs a key from your GitHub account. The key stays only on this device.</p>
+    <ol>
+      <li>On GitHub, open your picture (top right), then <b>Settings</b>, <b>Developer settings</b>, <b>Personal access tokens</b>, <b>Fine-grained tokens</b>.</li>
+      <li>Click <b>Generate new token</b>. Name it "KY stocks", and set the expiry as long as you like.</li>
+      <li>Under <b>Repository access</b>, choose <b>Only select repositories</b> and pick your website.</li>
+      <li>Under <b>Permissions</b>, set <b>Contents</b> to <b>Read and write</b>.</li>
+      <li>Click <b>Generate token</b>, copy it, and paste it below.</li>
+    </ol>
+    <label>GitHub username<input id="owner" autocomplete="off" spellcheck="false"></label>
+    <label>Website name on GitHub (repository)<input id="repo" autocomplete="off" spellcheck="false"></label>
+    <label>Key (token)<input id="token" type="password" autocomplete="off" spellcheck="false"></label>
+    <button class="btn" type="button" id="save-setup">Save settings</button>
+    <button class="plain" type="button" id="forget" style="margin-top:12px">Remove the key from this device</button>
+  </section>
+</main>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Manila'});
+const say=(t,cls='')=>{const s=$('[role=status]');s.textContent=t;s.className=cls};
+const rows=$$('.row'),field=k=>$(`[data-k="${k}"] input`);
+$('.date').textContent='Today: '+new Date().toLocaleDateString('en-PH',{timeZone:'Asia/Manila',weekday:'long',month:'long',day:'numeric',year:'numeric'});
+
+// Numbers: tap + or −, or type
+const mark=()=>rows.forEach(r=>{const n=+$('input',r).value||0;$('small',r).textContent=n?'':'Sold out'});
+rows.forEach(r=>{
+  const i=$('input',r),set=n=>{i.value=Math.max(0,Math.min(999,n));mark();say('')};
+  $('.less',r).onclick=()=>set((+i.value||0)-1);
+  $('.more',r).onclick=()=>set((+i.value||0)+1);
+  i.oninput=()=>{mark();say('')};
+});
+
+// Start from what the website shows now
+const load=()=>new Promise(ok=>{const s=document.createElement('script');s.src='today.js?t='+Date.now();s.onload=s.onerror=ok;document.head.append(s)});
+load().then(()=>{const l=(window.KY_TODAY||{}).left||{};['egg','cassava','buko'].forEach(k=>field(k).value=parseInt(l[k])||0);mark()});
+
+// Settings, kept only in this browser
+const cfg=JSON.parse(localStorage.kyStocks||'{}');
+const host=location.hostname.match(/^([\w-]+)\.github\.io$/i),first=location.pathname.split('/')[1];
+if(!cfg.owner&&host)cfg.owner=host[1];
+if(!cfg.repo&&host)cfg.repo=first&&!first.includes('.')?first:host[1]+'.github.io';
+const setup=$('#setup'),showSetup=()=>{$('#owner').value=cfg.owner||'';$('#repo').value=cfg.repo||'';$('#token').value=cfg.token||'';setup.hidden=false;setup.scrollIntoView({behavior:'smooth'})};
+$('#open-setup').onclick=showSetup;
+$('#save-setup').onclick=()=>{
+  cfg.owner=$('#owner').value.trim();cfg.repo=$('#repo').value.trim();cfg.token=$('#token').value.trim();
+  if(!cfg.owner||!cfg.repo||!cfg.token){say('Please fill in all three settings.','bad');return}
+  localStorage.kyStocks=JSON.stringify(cfg);setup.hidden=true;say('Settings saved. You can update the website now.','ok');scrollTo({top:0,behavior:'smooth'});
+};
+$('#forget').onclick=()=>{delete cfg.token;localStorage.kyStocks=JSON.stringify(cfg);$('#token').value='';say('The key was removed from this device.','ok')};
+
+// Save: writes a new today.js to GitHub, and the website updates in about a minute
+const fileText=(left)=>`// FRESH TODAY BOARD. Easiest way to change it: open stocks.html on your website.
+//
+// 1. date: TODAY's date as year-month-day, in quotes, like "2026-12-23".
+//    If the date is not today, the board hides the numbers
+//    and asks customers to message you instead.
+// 2. left: how many of each are left. Use 0 for sold out.
+// 3. Keep sample: false (true adds a "Sample numbers" tag).
+//
+// Keep the quotes, commas and brackets exactly as they are.
+window.KY_TODAY = {
+  sample: false,
+  date: "${today}",
+  left: { egg: ${left.egg}, cassava: ${left.cassava}, buko: ${left.buko} }
+};
+`;
+const b64=s=>btoa(unescape(encodeURIComponent(s)));
+$('#stock').addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(!cfg.owner||!cfg.repo||!cfg.token){say('First, do the one-time setup below.','bad');showSetup();return}
+  const left={};['egg','cassava','buko'].forEach(k=>left[k]=Math.max(0,Math.min(999,parseInt(field(k).value)||0)));
+  const btn=$('.btn',e.target);btn.disabled=true;say('Updating…');
+  const url=`https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents/today.js`;
+  const head={Authorization:'Bearer '+cfg.token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
+  try{
+    const cur=await fetch(url+'?t='+Date.now(),{headers:head,cache:'no-store'});
+    if(cur.status===401)throw 'Your GitHub key is wrong or has expired. Open Settings and paste a new one.';
+    if(cur.status===404||cur.status===403)throw 'GitHub could not find your website, or the key cannot change it. Check the username, website name and key in Settings.';
+    if(!cur.ok)throw 'GitHub did not answer. Check your internet and try again.';
+    const {sha}=await cur.json();
+    const put=await fetch(url,{method:'PUT',headers:head,body:JSON.stringify({message:'Fresh today: egg '+left.egg+', cassava '+left.cassava+', buko '+left.buko,content:b64(fileText(left)),sha})});
+    if(!put.ok)throw put.status===409?'Someone else changed it at the same time. Please press Update again.':'GitHub did not save it (error '+put.status+'). Please try again.';
+    say('Saved! The website shows the new numbers in about a minute.','ok');
+  }catch(err){say(typeof err==='string'?err:'Could not reach GitHub. Check your internet and try again.','bad')}
+  finally{btn.disabled=false}
+});
+</script>
+</body>
+</html>
