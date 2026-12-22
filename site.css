@@ -314,3 +314,14 @@ html:has(dialog[open]){overflow:hidden}
   .pop-head{margin-bottom:16px}
   .pop-head h2{font-size:28px}
 }
+
+/* Medium screens: menu links move to their own row, like on phones */
+nav a{white-space:nowrap}
+@media (max-width:780px){
+  header .wrap{height:auto;flex-wrap:wrap;gap:0 10px;padding-top:12px}
+  nav{display:contents}
+  .brand{flex:1 1 calc(100% - 160px);min-width:0}
+  nav .btn{order:1}
+  nav a:not(.btn){order:2;flex:1 1 auto;min-height:44px;display:flex;align-items:center;justify-content:center}
+  section{scroll-margin-top:140px}
+}
