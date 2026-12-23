@@ -351,3 +351,19 @@ nav a{white-space:nowrap}
 .faq a{color:var(--red);font-weight:800}
 .center.two{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
 @media (max-width:620px){.faq{padding:24px 20px}.holiday{font-size:14px}}
+
+/* ---------- Christmas look (switched on by site.js until Jan 2, 2027) ---------- */
+html.xmas .brand{position:relative}
+.santa-hat{position:absolute;left:-3px;top:-13px;width:34px;height:30px;transform:rotate(-18deg);pointer-events:none;filter:drop-shadow(0 2px 1px rgba(90,52,32,.25))}
+.parol{width:26px;height:26px;flex:0 0 26px;vertical-align:-7px;margin-right:6px;animation:parol-glow 2.4s ease-in-out infinite}
+@keyframes parol-glow{50%{filter:drop-shadow(0 0 6px #FFD58A)}}
+.lights{position:absolute;left:0;right:0;top:calc(100% + 22px);height:26px;display:flex;justify-content:space-around;pointer-events:none;overflow:hidden;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='14'%3E%3Cpath d='M0 3 Q12 13 24 3 T48 3' fill='none' stroke='%235A3420' stroke-width='1.6'/%3E%3C/svg%3E") 0 2px/48px 14px repeat-x}
+.lights i{width:9px;height:14px;margin-top:9px;border-radius:50% 50% 45% 45%;background:var(--b);box-shadow:0 0 8px 2px var(--b);position:relative;animation:twinkle 1.8s ease-in-out infinite;animation-delay:var(--d)}
+.lights i::before{content:"";position:absolute;left:2px;top:-4px;width:5px;height:5px;border-radius:1px;background:#5A3420}
+@keyframes twinkle{50%{opacity:.35;box-shadow:none}}
+.snowfall{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.snowfall span{position:absolute;top:-24px;color:var(--c);font-size:var(--s);opacity:.75;animation:fall var(--t) linear infinite;animation-delay:var(--d)}
+@keyframes fall{to{transform:translate(var(--x),110vh) rotate(300deg)}}
+@media (prefers-reduced-motion:reduce){.lights i,.parol,.snowfall{animation:none}.snowfall{display:none}}
+@media (max-width:620px){.santa-hat{width:30px;height:27px;left:-3px;top:-11px}.lights{top:calc(100% + 18px)}}

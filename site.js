@@ -133,3 +133,22 @@ if($('.hero'))$$('a[href="index.html"]').forEach(a=>a.addEventListener('click',e
 (()=>{const b=document.querySelector('.holiday[data-until]');if(!b)return;
   const today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Manila'});
   if(today>=b.dataset.until)b.remove()})();
+
+// Christmas look: parol, Santa hat, lights and falling stars, until Jan 2, 2027 (Manila time)
+(()=>{
+  const until='2027-01-02',today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Manila'});
+  if(today>=until)return;
+  document.documentElement.classList.add('xmas');
+  const brand=document.querySelector('header .brand');
+  if(brand)brand.insertAdjacentHTML('afterbegin','<svg class="santa-hat" viewBox="0 0 40 36" aria-hidden="true"><path d="M5 27 C9 13 17 4 30 6 C35 7 37 13 35 20 C31 14 26 13 22 15 C26 18 29 23 30 27 Z" fill="#C8502B"/><rect x="2" y="25" width="31" height="8" rx="4" fill="#FFF4E0"/><circle cx="35" cy="21" r="4.5" fill="#FFF4E0"/></svg>');
+  const p=document.querySelector('.holiday p');
+  if(p)p.insertAdjacentHTML('afterbegin','<svg class="parol" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 L24.5 14 L37 14.5 L27 22.5 L31 35 L20 27.5 L9 35 L13 22.5 L3 14.5 L15.5 14 Z" fill="#FFD58A" stroke="#FFF4E0" stroke-width="1.5"/><circle cx="20" cy="19" r="4" fill="#E9A23B"/></svg>');
+  const head=document.querySelector('header');
+  if(head){const colors=['#C8502B','#E9A23B','#FFD58A','#5A3420'];let h='';
+    for(let i=0;i<40;i++)h+=`<i style="--b:${colors[i%4]};--d:${(i%5)*.35}s"></i>`;
+    head.insertAdjacentHTML('beforeend',`<div class="lights" aria-hidden="true">${h}</div>`);}
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    const n=innerWidth<620?10:18,c=['#E9A23B','#C8502B','#FFD58A'];let s='';
+    for(let i=0;i<n;i++)s+=`<span style="left:${Math.random()*100}%;--c:${c[i%3]};--s:${10+Math.random()*10}px;--t:${12+Math.random()*10}s;--d:-${Math.random()*20}s;--x:${(Math.random()*80-40)|0}px">${i%2?'✦':'❄'}</span>`;
+    document.body.insertAdjacentHTML('beforeend',`<div class="snowfall" aria-hidden="true">${s}</div>`);}
+})();
