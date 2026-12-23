@@ -365,5 +365,7 @@ html.xmas .brand{position:relative}
 .snowfall{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
 .snowfall span{position:absolute;top:-24px;color:var(--c);font-size:var(--s);opacity:.75;animation:fall var(--t) linear infinite;animation-delay:var(--d)}
 @keyframes fall{to{transform:translate(var(--x),110vh) rotate(300deg)}}
+html.xmas .holiday{position:relative;z-index:11;padding-bottom:18px}
+.holiday .lights{top:auto;bottom:-4px}
 @media (prefers-reduced-motion:reduce){.lights i,.parol,.snowfall{animation:none}.snowfall{display:none}}
 @media (max-width:620px){.santa-hat{width:30px;height:27px;left:-3px;top:-11px}.lights{top:calc(100% + 18px)}}
