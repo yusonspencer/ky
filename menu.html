@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png">
 <link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=13">
+<link rel="stylesheet" href="site.css?v=14">
 </head>
 <body>
 
@@ -41,6 +41,7 @@
     <nav>
       <a href="index.html">Home</a>
       <a href="menu.html" aria-current="page">Menu</a>
+      <a href="gallery.html">Gallery</a>
       <a href="about.html">Our story</a>
       <a href="visit.html">Visit</a>
       <a class="btn" href="#order">Order now</a>
@@ -78,7 +79,7 @@
           </div>
         </article>
         <article class="card">
-          <div class="art"><img src="images/art/buko-pie.svg" alt="Illustration of a slice of buko pie"><span class="tag">Photo coming soon</span></div>
+          <img src="images/gallery/buko-pie-slice-on-pie-4660.webp" alt="Slice of buko pie resting on the pie, showing the creamy buko filling">
           <div class="body">
             <h3>Buko Pie</h3>
             <p>Sweet buko filling in a golden pie shell.</p>
@@ -87,7 +88,17 @@
             <div class="row"><span class="price">₱210</span><a class="btn" href="#order" data-add="buko" aria-label="Add Buko Pie to your order">Add</a></div>
           </div>
         </article>
+        <article class="card">
+          <img src="images/gallery/half-egg-half-buko-whole-4600.webp" alt="Tray with half egg pie and half buko pie, side by side">
+          <div class="body">
+            <h3>Half Egg Pie, Half Buko Pie Combo</h3>
+            <p>Can't choose? Get both in one tray.</p>
+            <p class="contains">Contains egg, milk, wheat and coconut</p>
+            <div class="row"><span class="price">₱210</span><a class="btn" href="#order" data-add="combo" aria-label="Add Half Egg Pie, Half Buko Pie Combo to your order">Add</a></div>
+          </div>
+        </article>
       </div>
+      <div class="center"><a class="btn" href="gallery.html">See more photos</a></div>
     </div>
   </section>
 
@@ -160,7 +171,7 @@
         </details>
         <details>
           <summary>What allergens are in them?</summary>
-          <p>Egg pie has egg, milk and wheat. Buko pie has egg, milk, wheat and coconut. Cassava cake has egg and milk, with no wheat flour. All three are baked in the same kitchen, so if you have a serious allergy, please message us before ordering.</p>
+          <p>Egg pie has egg, milk and wheat. Buko pie has egg, milk, wheat and coconut. Cassava cake has egg and milk, with no wheat flour. The half egg pie, half buko pie combo has egg, milk, wheat and coconut. They are all baked in the same kitchen, so if you have a serious allergy, please message us before ordering.</p>
         </details>
       </div>
       <div class="center"><a class="btn" href="#order">Build your order</a></div>
@@ -206,9 +217,14 @@
           <div class="step"><button type="button" class="less" aria-label="One less Cassava Cake" disabled>−</button><output aria-label="Cassava Cake quantity">0</output><button type="button" class="more" aria-label="One more Cassava Cake">+</button></div>
         </div>
         <div class="line" data-item="buko" data-name="Buko Pie" data-price="210">
-          <img loading="lazy" src="images/art/buko-pie.svg" alt="" style="object-position:32% 50%">
+          <img loading="lazy" src="images/gallery/buko-pie-slice-on-pie-4660-640.webp" alt="" style="object-position:50% 50%">
           <div><h3>Buko Pie</h3><span>₱210 each</span></div>
           <div class="step"><button type="button" class="less" aria-label="One less Buko Pie" disabled>−</button><output aria-label="Buko Pie quantity">0</output><button type="button" class="more" aria-label="One more Buko Pie">+</button></div>
+        </div>
+        <div class="line long" data-item="combo" data-name="Half Egg Pie, Half Buko Pie Combo" data-price="210">
+          <img loading="lazy" src="images/gallery/half-egg-half-buko-whole-4600-640.webp" alt="" style="object-position:50% 50%">
+          <div><h3>Half Egg Pie, Half Buko Pie Combo</h3><span>₱210 each</span></div>
+          <div class="step"><button type="button" class="less" aria-label="One less Half Egg Pie, Half Buko Pie Combo" disabled>−</button><output aria-label="Half Egg Pie, Half Buko Pie Combo quantity">0</output><button type="button" class="more" aria-label="One more Half Egg Pie, Half Buko Pie Combo">+</button></div>
         </div>
       </div>
       <div class="fields">
@@ -236,7 +252,7 @@
     </div>
   </form>
 </dialog>
-<script src="site.js?v=13"></script>
+<script src="site.js?v=14"></script>
 
 </body>
 </html>
