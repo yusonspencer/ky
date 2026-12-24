@@ -118,7 +118,7 @@ if($('.hero'))$$('a[href="index.html"]').forEach(a=>a.addEventListener('click',e
   const items=$$('.gallery button');if(!items.length)return;
   const v=document.querySelector('.viewer'),img=v.querySelector('img'),cap=v.querySelector('p');
   let n=0,x0=null;
-  const show=i=>{n=(i+items.length)%items.length;const s=items[n].querySelector('img');img.src=s.src;img.alt=s.alt;cap.textContent=(n+1)+' of '+items.length};
+  const show=i=>{n=(i+items.length)%items.length;const s=items[n].querySelector('img');img.src=items[n].dataset.full||s.src;img.alt=s.alt;cap.textContent=(n+1)+' of '+items.length};
   items.forEach((b,i)=>b.addEventListener('click',()=>{show(i);v.showModal()}));
   v.querySelector('.prev').onclick=()=>show(n-1);
   v.querySelector('.next').onclick=()=>show(n+1);
