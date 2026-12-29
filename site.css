@@ -354,7 +354,7 @@ nav a{white-space:nowrap}
 html.xmas .brand{position:relative}
 .santa-hat{position:absolute;left:-3px;top:-13px;width:34px;height:30px;transform:rotate(-18deg);pointer-events:none;filter:drop-shadow(0 2px 1px rgba(90,52,32,.25))}
 .parol{width:26px;height:26px;flex:0 0 26px;vertical-align:-7px;margin-right:6px;animation:parol-glow 2.4s ease-in-out infinite}
-@media (max-width:780px){.santa-hat{width:20px;height:18px;left:-5px;top:-5px}.parol{width:20px;height:20px;vertical-align:-5px;margin-right:3px}}
+@media (max-width:780px){.santa-hat{width:20px;height:18px;left:-5px;top:-6px}.parol{width:20px;height:20px;vertical-align:-5px;margin-right:3px}}
 @keyframes parol-glow{50%{filter:drop-shadow(0 0 6px #FFD58A)}}
 .lights{position:absolute;left:0;right:0;top:calc(100% + 22px);height:26px;display:flex;justify-content:space-around;pointer-events:none;overflow:hidden;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='14'%3E%3Cpath d='M0 3 Q12 13 24 3 T48 3' fill='none' stroke='%235A3420' stroke-width='1.6'/%3E%3C/svg%3E") 0 2px/48px 14px repeat-x}
@@ -367,7 +367,7 @@ html.xmas .brand{position:relative}
 html.xmas .holiday{position:relative;z-index:11;padding-bottom:18px}
 .holiday .lights{top:auto;bottom:-4px}
 @media (prefers-reduced-motion:reduce){.lights i,.parol,.snowfall{animation:none}.snowfall{display:none}}
-@media (max-width:620px){.santa-hat{width:30px;height:27px;left:-3px;top:-11px}.lights{top:calc(100% + 18px)}}
+@media (max-width:620px){.lights{top:calc(100% + 14px)}}
 
 /* Long names in the order form: on phones the - and + buttons go under the name */
 @media (max-width:620px){.line.long{gap:8px 12px}.line.long>div:nth-child(2){grid-column:2/-1}.line.long .step{grid-column:2/-1;justify-self:end}}
